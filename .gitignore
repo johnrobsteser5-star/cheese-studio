@@ -10,3 +10,5 @@ server/local-ai/.venv/
 data/studio.db
 .env
 .DS_Store
+__pycache__/
+*.pyc
