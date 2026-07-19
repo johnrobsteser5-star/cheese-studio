@@ -1,0 +1,46 @@
+{
+  "name": "cheese-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal AI video studio with expert director",
+  "scripts": {
+    "dev": "concurrently -n ltx,head,api,web -c magenta,cyan,blue,green \"npm run local-ai\" \"npm run local-talking-head\" \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:fresh": "bash scripts/stop-studio.sh && npm run dev",
+    "stop": "bash scripts/stop-studio.sh",
+    "dev:server": "node server/index.js",
+    "dev:client": "vite --config client/vite.config.js",
+    "build": "vite build --config client/vite.config.js",
+    "start": "NODE_ENV=production node server/index.js",
+    "local-ai:setup": "bash server/local-ai/setup.sh",
+    "local-ai:resume": "bash server/local-ai/resume_download.sh",
+    "local-ai:download-curl": "bash server/local-ai/download_curl.sh",
+    "local-ai:redownload": "bash server/local-ai/redownload.sh",
+    "local-ai": "bash server/local-ai/run.sh",
+    "local-talking-head": "bash server/local-ai/run_talking_head.sh",
+    "local-talking-head:setup": "bash server/local-ai/setup_talking_head.sh",
+    "render:trailer": "node scripts/render-cheese-trailer.js",
+    "render:trailer:v2": "node scripts/render-cheese-trailer-v2.js",
+    "render:trailer:v3": "node scripts/render-cheese-trailer-v3.js",
+    "render:trailer:v4": "node scripts/render-cheese-trailer-v4.js",
+    "verify:audio": "node scripts/verify-audio-fix.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "ffmpeg-static": "^5.3.0",
+    "ffprobe-static": "^3.1.0",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^4.77.0",
+    "uuid": "^11.0.3"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0",
+    "vite": "^6.0.3"
+  }
+}

@@ -1,0 +1,13 @@
+[
+  { "id": "peter", "name": "Peter Griffin", "emoji": "🍺", "voice": "en-US-GuyNeural" },
+  { "id": "stewie", "name": "Stewie Griffin", "emoji": "👶", "voice": "en-GB-RyanNeural" },
+  { "id": "spongebob", "name": "SpongeBob", "emoji": "🧽", "voice": "en-US-DavisNeural" },
+  { "id": "patrick", "name": "Patrick Star", "emoji": "⭐", "voice": "en-US-TonyNeural" },
+  { "id": "mario", "name": "Mario", "emoji": "🍄", "voice": "en-US-ChristopherNeural" },
+  { "id": "luigi", "name": "Luigi", "emoji": "🟢", "voice": "en-US-EricNeural" },
+  { "id": "batman", "name": "Batman", "emoji": "🦇", "voice": "en-US-AndrewNeural" },
+  { "id": "joker", "name": "Joker", "emoji": "🃏", "voice": "en-US-RogerNeural" },
+  { "id": "narrator", "name": "Narrator", "emoji": "🎙️", "voice": "en-US-JennyNeural" },
+  { "id": "coach", "name": "Motivation Coach", "emoji": "💪", "voice": "en-US-BrianNeural" },
+  { "id": "scientist", "name": "Scientist", "emoji": "🔬", "voice": "en-US-SteffanNeural" }
+]

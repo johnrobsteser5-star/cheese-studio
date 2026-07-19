@@ -1,0 +1,11 @@
+# Local AI video worker (Apple Silicon / MPS) dependencies.
+# Installed into an isolated virtualenv by setup.sh — does not touch system Python.
+torch>=2.4
+diffusers>=0.32
+transformers>=4.44
+accelerate>=0.34
+sentencepiece>=0.2
+protobuf>=4.25
+imageio>=2.34
+imageio-ffmpeg>=0.5
+Pillow>=10.0

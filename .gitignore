@@ -1,0 +1,12 @@
+node_modules/
+dist/
+output/
+uploads/
+server/local-ai/models/
+server/local-ai/checkpoints/
+server/local-ai/gfpgan/weights/
+server/local-ai/.venv/
+*.pth
+data/studio.db
+.env
+.DS_Store

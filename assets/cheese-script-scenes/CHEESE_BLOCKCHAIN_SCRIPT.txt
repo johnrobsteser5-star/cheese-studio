@@ -1,0 +1,56 @@
+CHEESE BLOCKCHAIN — INVESTOR TRAILER SCRIPT (12 SCENES)
+IMAGE FOLDERS (12 scenes each — upload in order scene01 → scene12):
+  SET A — Cinematic 3D:   set-a-cinematic-3d/scene01-hook.png … scene12-cta.png
+  SET B — Photoreal 4D:   set-b-photoreal-4d/scene01-hook.png … scene12-cta.png
+Scene 8 in both sets = scene08-nch-coin.png (native coin, NOT a token).
+
+────────────────────────────────────────────────────────────
+
+SCENE 1 — HOOK (0:00–0:08)
+Visual: Black screen. Gold particles swirl. CHEESE logo forms.
+VO: "What if the blockchain could think — before you even clicked send?"
+
+SCENE 2 — THE PROBLEM (0:08–0:20)
+Visual: Old blockchains as gray, slow conveyor belts. Hack alerts. Middlemen taking cuts.
+VO: "Traditional blockchains were never built for intelligence. They're ledgers with AI pasted on top. Slow. Reactive. Already outdated."
+
+SCENE 3 — THE REVELATION (0:20–0:35)
+Visual: 27 glowing AI nodes pulse into one core engine. Neural networks fire in real time.
+VO: "CHEESE Blockchain is different. Twenty-seven AI models. Not plugins. Not add-ons. The core engine — built from scratch. Fraud detection. Price prediction. Smart routing. Self-learning consensus. The network gets smarter with every block."
+
+SCENE 4 — FARMERS CONSENSUS (0:35–0:50)
+Visual: Producer and investor icons connect on-chain. Transparent ledger. Funds flow direct. No gatekeepers.
+VO: "Farmers Consensus. Producers and investors aligned on one chain. Transparent financing. Real utility. Real returns. No middlemen. No hidden fees. Just trust — written in code."
+
+SCENE 5 — NOTARY (0:50–1:05)
+Visual: Document → SHA-256 hash → stamped on blockchain → green verified checkmark.
+VO: "CHEESE Notary. Stamp any document on-chain. Your file never leaves your device — only its digital fingerprint is recorded. Tamper-proof. Legal-grade. Immutable forever."
+
+SCENE 6 — WALLET (1:05–1:18)
+Visual: Sleek mobile wallet UI. Balances, send, receive, biometric unlock.
+VO: "CHEESE Wallet. Your keys. Your coins. Multi-chain. Secure. Mobile-first. Everything in one place — send, swap, stake, and notarize without leaving the app."
+
+SCENE 7 — DEX (1:18–1:32)
+Visual: Trading interface. NCH/USDT pair. Liquidity pools. Swap animation. Charts rising.
+VO: "CHEESE DEX. Trade without middlemen. Swap NCH instantly. Provide liquidity. Earn on every trade. Decentralized. Non-custodial. Your gateway to DeFi — powered by AI."
+
+SCENE 8 — NCH NATIVE COIN (1:32–1:48)
+Visual: NCH native coin spinning. 21,000,000 supply counter. Staking rewards flowing. Governance vote UI.
+VO: "NCH — Native CHEESE Coin. Twenty-one million coins. Fixed forever. Zero inflation. Not a token. Not an add-on. The native coin of the chain. Stake to earn. Trade to grow. Vote to govern. The fuel that powers every feature in the ecosystem."
+
+SCENE 9 — CHEESE GAMES (1:48–2:02)
+Visual: Immersive 3D gaming arena. Players earn NCH on-chain. Leaderboards, quests, and play-to-earn rewards pulse across the CHEESE ecosystem.
+VO: "CHEESE Games. Play inside the blockchain. Earn native NCH while you compete. On-chain rewards. Real ownership. Real stakes. Where gaming meets crypto — and every win is written on the ledger."
+
+SCENE 10 — CHEESE STUDIO (2:02–2:16)
+Visual: AI video studio interface. Script becomes cinematic scenes. Presenter, voice, visuals, and export — all in one creative command center.
+VO: "CHEESE Studio. Your AI movie maker built on CHEESE. Turn any script into a full video — scenes, voice, visuals, and polish. Create promos, explainers, and investor films without a production team. The studio that thinks like a director."
+
+SCENE 11 — INVESTOR CLOSE (2:16–2:30)
+Visual: Full ecosystem map: AI core → Wallet → DEX → Notary → Farmers Consensus → NCH → CHEESE Games → CHEESE Studio. Rocket launch.
+VO: "This isn't another copy-paste chain. This is AI Blockchain 2.0. The Thinking Blockchain — with native coin, real games, and an AI studio built in. Built live. Built different. Built for investors who move first."
+
+SCENE 12 — CTA (2:30–2:40)
+Visual: CHEESE logo glow. Website URL. Social icons.
+VO: "CHEESE Blockchain. Where AI meets crypto. Get in before the world catches on. cheeseblockchain.com"
+On-screen text: CHEESE BLOCKCHAIN · 27 AI CORE ENGINE · NCH NATIVE COIN · GAMES · STUDIO · cheeseblockchain.com
